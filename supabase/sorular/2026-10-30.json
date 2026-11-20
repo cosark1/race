@@ -1,0 +1,67 @@
+{
+  "tarih": "2026-10-30",
+  "baslik": "Birlik ve Beraberlik",
+  "korpus_hutbe_id": "30.10.2026",
+  "sorular": [
+    {
+      "sira": 1,
+      "metin": "Hutbede aktarılan hadise göre, kıyamet gününde peygamberlerin ve şehitlerin Allah’a yakınlıkları sebebiyle gıpta edeceği kullar kimlerdir?",
+      "secenekler": [
+        "Yetimlerin ve dulların yanında duranlar",
+        "Gece ibadetini hiç terk etmeyenler",
+        "Sırlarını koruyan komşular",
+        "Sırf Allah için birbirlerini sevenler"
+      ],
+      "dogru_idx": 3,
+      "aciklama": "“Bunlar, aralarında akrabalık bağı ya da herhangi bir menfaat bulunmayıp sırf Allah için birbirlerini sevenlerdir” (Ebû Dâvûd, Büyû, (İcâre), 76)."
+    },
+    {
+      "sira": 2,
+      "metin": "Hutbeye göre en büyük gücümüz nasıl tarif edilir?",
+      "secenekler": [
+        "Ortak bir tarih bilinci etrafında kenetlenmek",
+        "Kalplerimizi aynı duygular etrafında birleştirmek, birbirimizin sevinç ve kederlerini paylaşmak",
+        "Ekonomik bağımsızlığımızı korumak",
+        "Birbirimizin kusurlarını örtmek"
+      ],
+      "dogru_idx": 1,
+      "aciklama": "“En büyük gücümüz, kalplerimizi aynı duygular etrafında birleştirmek, birbirimizin sevinç ve kederlerini paylaşmaktır.”"
+    },
+    {
+      "sira": 3,
+      "metin": "Hutbeye göre istiklalimizin sembolü bayrağımızı göklerde nasıl dalgalandırdık?",
+      "secenekler": [
+        "El ele vererek",
+        "Tek yürek olarak",
+        "Kardeşlik bağımızla",
+        "Omuz omuza durarak"
+      ],
+      "dogru_idx": 0,
+      "aciklama": "“İstiklalimizin sembolü bayrağımızı el ele vererek göklerde dalgalandırdık.”"
+    },
+    {
+      "sira": 4,
+      "metin": "Hutbede Saff Suresi 61/4. ayete göre Allah kimleri sever?",
+      "secenekler": [
+        "Hak yolunda sabredip bekleyenleri",
+        "Aralarındaki dargınlığı giderip barışanları",
+        "Kendi yolunda kenetlenmiş bir yapı gibi saf bağlayarak çarpışanları",
+        "Birbirine destek olup yardımlaşanları"
+      ],
+      "dogru_idx": 2,
+      "aciklama": "“Allah, kendi yolunda kenetlenmiş bir yapı gibi saf bağlayarak çarpışanları sever.” (Saff, 61/4)"
+    },
+    {
+      "sira": 5,
+      "metin": "Hutbeye göre camiden ayrıldıktan sonra “asıl mesele” nedir?",
+      "secenekler": [
+        "Camideki saf düzenine hayatta da riayet etmek",
+        "Camide yan yana durduğumuz gibi hayatın içinde de birbirimize destek olabilmek",
+        "Cemaatle namazı hiç aksatmamak",
+        "Camiden ayrıldıktan sonra da zikri sürdürmek"
+      ],
+      "dogru_idx": 1,
+      "aciklama": "“Asıl mesele, camide yan yana durduğumuz gibi hayatın içinde de birbirimize destek olabilmektir.”"
+    }
+  ]
+}

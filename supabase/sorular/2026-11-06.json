@@ -1,0 +1,67 @@
+{
+  "tarih": "2026-11-06",
+  "baslik": "İbadet",
+  "korpus_hutbe_id": "06.11.2026",
+  "sorular": [
+    {
+      "sira": 1,
+      "metin": "Hutbeye göre zekât, malımızı ve servetimizi arındırırken bizi hangi hastalıktan korur?",
+      "secenekler": [
+        "İsraf hastalığından",
+        "Kibir hastalığından",
+        "Cimrilik hastalığından",
+        "Hırs hastalığından"
+      ],
+      "dogru_idx": 2,
+      "aciklama": "“Zekât, malımızı ve servetimizi maddi ve manevi kirlerden arındırırken bizleri de cimrilik hastalığından korur.”"
+    },
+    {
+      "sira": 2,
+      "metin": "Hutbeye göre hac bizlere neyi hatırlatır?",
+      "secenekler": [
+        "Bütün insanların Allah katında bir tarağın dişleri gibi eşit olduğunu",
+        "Müslümanların aynı kıbleye yöneldiğini",
+        "Ayrılığın en büyük zayıflık olduğunu",
+        "Ümmetin birliğinin en güçlü simgesinin Kâbe olduğunu"
+      ],
+      "dogru_idx": 0,
+      "aciklama": "“Hac ise kötü sözlerden, kavgadan ve öfkeden uzak kalmayı, bütün insanların Allah katında bir tarağın dişleri gibi eşit olduğunu bizlere hatırlatır.”"
+    },
+    {
+      "sira": 3,
+      "metin": "Hutbede ibadet olarak sayılan örneklerden hangisi geçmez?",
+      "secenekler": [
+        "Engelli bir kardeşimizin hayatını kolaylaştırmak",
+        "İhtiyaç sahibi bir öğrencinin eğitimine destek olmak",
+        "Geçim sıkıntısı çeken bir komşumuzun yardımına koşmak",
+        "Yetim bir çocuğun başını okşamak"
+      ],
+      "dogru_idx": 3,
+      "aciklama": "“Engelli bir kardeşimizin hayatını kolaylaştırmak, ihtiyaç sahibi bir öğrencinin eğitimine destek olmak, geçim sıkıntısı çeken bir komşumuzun yardımına koşmak ibadettir.” Yetim çocuğun başını okşamak hutbede geçmez."
+    },
+    {
+      "sira": 4,
+      "metin": "Hutbede organ bağışından söz edilirken hangi hassasiyetlerin dikkate alınması gerektiği belirtilir?",
+      "secenekler": [
+        "Hukuki ve ahlaki hassasiyetlerin",
+        "Dinî ve tıbbi hassasiyetlerin",
+        "Ailevi ve toplumsal hassasiyetlerin",
+        "Vicdani ve insani hassasiyetlerin"
+      ],
+      "dogru_idx": 1,
+      "aciklama": "“…çaresizce bekleyen bir kardeşimiz için dini ve tıbbi hassasiyetleri dikkate alarak organ bağışında bulunmak bir iyiliktir ve her iyilik bir ibadettir.”"
+    },
+    {
+      "sira": 5,
+      "metin": "Hutbenin kapanışındaki Nahl sûresi 97. ayetin mealine göre salih amel işleyen müminlere ne yaşatılacaktır?",
+      "secenekler": [
+        "Geniş bir rızık",
+        "Sonsuz bir huzur",
+        "Bereketli bir ömür",
+        "Hoş bir hayat"
+      ],
+      "dogru_idx": 3,
+      "aciklama": "“Erkek ya da kadın, kim mümin olarak salih amel işlerse, elbette ona hoş bir hayat yaşatacağız…” (Nahl, 16/97)"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "tarih": "2026-11-13",
+  "baslik": "Dijital Mecrada Ahlak",
+  "korpus_hutbe_id": "13.11.2026",
+  "sorular": [
+    {
+      "sira": 1,
+      "metin": "Hutbeye göre sosyal medyada ekranın diğer ucunda kim vardır?",
+      "secenekler": [
+        "Hesabı sorulacak bir şahit",
+        "İncitilmemesi gereken bir gönül, haysiyeti korunması gereken bir insan",
+        "Kimliğini gizleyen güvenilmez bir yabancı",
+        "Doğruyu bekleyen bir okuyucu kitlesi"
+      ],
+      "dogru_idx": 1,
+      "aciklama": "“Oysa ekranın diğer ucunda da incitilmemesi gereken bir gönül, haysiyeti korunması gereken bir insan vardır.”"
+    },
+    {
+      "sira": 2,
+      "metin": "Hutbede görünmezlik hissinin insanları sevk edebileceği davranışlar arasında hangisi sayılmaz?",
+      "secenekler": [
+        "Yalan",
+        "Hakaret",
+        "İftira",
+        "Gıybet"
+      ],
+      "dogru_idx": 3,
+      "aciklama": "“Bu ortamların sunduğu görünmezlik hissi de bazı insanları; tecessüs, yalan, hakaret ve iftira gibi yanlış davranışlara sevk edebilmektedir.” Gıybet bu sayımda geçmez."
+    },
+    {
+      "sira": 3,
+      "metin": "Hutbede aktarılan hadise göre kişiye günah olarak yeten şey nedir?",
+      "secenekler": [
+        "Her duyduğunu söylemesi",
+        "Her gördüğünü paylaşması",
+        "Her bildiğini yazması",
+        "Her düşündüğünü yorumlaması"
+      ],
+      "dogru_idx": 0,
+      "aciklama": "“Her duyduğunu söylemesi kişiye günah olarak yeter” (Ebû Dâvûd, Edeb, 80)."
+    },
+    {
+      "sira": 4,
+      "metin": "Hutbeye göre sosyal medyada geçirilen uzun saatler evlatlarımızın neyinden uzaklaşmasına yol açabilir?",
+      "secenekler": [
+        "Akranlarından",
+        "Derslerinden",
+        "Hayatın gerçeklerinden",
+        "Dinî değerlerinden"
+      ],
+      "dogru_idx": 2,
+      "aciklama": "“Sosyal medyada geçirilen uzun saatler, evlatlarımızın hayatın gerçeklerinden uzaklaşmasına, dikkatlerinin dağılmasına ve faydasız içeriklerle vakit kaybetmesine yol açabilmektedir.”"
+    },
+    {
+      "sira": 5,
+      "metin": "Hutbenin kapanışındaki Mü’minûn sûresi 3. ayetin mealine göre kurtuluşa eren müminler nelerden yüz çevirirler?",
+      "secenekler": [
+        "Şüpheli işlerden ve bilgisiz sözlerden",
+        "Faydasız işlerden ve boş sözlerden",
+        "Gösterişli işlerden ve tartışmalı sözlerden",
+        "Gereksiz işlerden ve kırıcı sözlerden"
+      ],
+      "dogru_idx": 1,
+      "aciklama": "“Kurtuluşa eren müminler, faydasız işlerden ve boş sözlerden yüz çevirirler.” (Mü’minûn, 23/3)"
+    }
+  ]
+}
