@@ -1,0 +1,67 @@
+{
+  "tarih": "2026-11-20",
+  "baslik": "Merhamet",
+  "korpus_hutbe_id": "20.11.2026",
+  "sorular": [
+    {
+      "sira": 1,
+      "metin": "Hutbeye göre Peygamberimiz bir serçenin can havliyle uçuştuğunu gördüğünde ne istemiştir?",
+      "secenekler": [
+        "Kuşa su ve yem verilmesini",
+        "Yavrularının derhal bırakılmasını",
+        "Kuşun kafesten çıkarılmasını",
+        "Yuvasının korunmasını"
+      ],
+      "dogru_idx": 1,
+      "aciklama": "“…yavrularının derhal bırakılmasını istemiş” (Ebû Dâvûd, Edeb, 163-164)."
+    },
+    {
+      "sira": 2,
+      "metin": "Hutbeye göre merhametin olmadığı yerde öfke vardır; öfkenin kontrol edilmediği yerde ise ne vardır?",
+      "secenekler": [
+        "Zulüm",
+        "Husumet",
+        "Şiddet",
+        "Fitne"
+      ],
+      "dogru_idx": 2,
+      "aciklama": "“Merhametin olmadığı yerde öfke, öfkenin kontrol edilmediği yerde ise şiddet vardır.”"
+    },
+    {
+      "sira": 3,
+      "metin": "Hutbede, temelinde merhamet eksikliği bulunduğu söylenen sorunlar arasında hangisi geçmez?",
+      "secenekler": [
+        "Evlerde eksilen huzur",
+        "Akran zorbalığı",
+        "İş ortamlarındaki mobing",
+        "Gençler arasında artan bağımlılık"
+      ],
+      "dogru_idx": 3,
+      "aciklama": "“Bugün, kimi evlerde eksilen huzurun, maalesef son dönemlerde duymaya başladığımız akran zorbalığının, sosyal hayatta; iş ve çalışma ortamlarında yaşanan birtakım mobing ve tahammülsüzlüklerin temelinde merhamet eksikliği vardır.” Gençler arasındaki bağımlılık bu sayımda geçmez."
+    },
+    {
+      "sira": 4,
+      "metin": "Hutbeye göre çocuklar merhameti anne babalarında nerede bulmalıdır?",
+      "secenekler": [
+        "Bakışlarının sıcaklığında, seslerinin tonunda",
+        "Sözlerinin gücünde, öğütlerinin çokluğunda",
+        "Fedakârlıklarının büyüklüğünde, emeklerinin değerinde",
+        "Gülüşlerinin samimiyetinde, sofralarının bereketinde"
+      ],
+      "dogru_idx": 0,
+      "aciklama": "“Çocuklarınız, merhametli olmayı ilk sizden öğrenmeli; merhameti bakışınızın sıcaklığında, sesinizin tonunda bulmalıdır.”"
+    },
+    {
+      "sira": 5,
+      "metin": "Hutbenin kapanışındaki ayete göre ahiret mutluluğuna erenler kimlerdir?",
+      "secenekler": [
+        "Birbirine hakkı ve sabrı tavsiye edenler",
+        "Birbirine sabrı ve merhameti tavsiye edenler",
+        "Birbirine sevgiyi ve saygıyı tavsiye edenler",
+        "Birbirine adaleti ve merhameti tavsiye edenler"
+      ],
+      "dogru_idx": 1,
+      "aciklama": "“İman edenlerden birbirine sabrı ve merhameti tavsiye edenler var ya, işte onlar ahiret mutluluğuna erenlerdir.” (Beled, 90/17-18)"
+    }
+  ]
+}
