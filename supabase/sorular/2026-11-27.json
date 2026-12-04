@@ -1,0 +1,67 @@
+{
+  "tarih": "2026-11-27",
+  "baslik": "Yetim",
+  "korpus_hutbe_id": "27.11.2026",
+  "sorular": [
+    {
+      "sira": 1,
+      "metin": "Hutbede, yetim kalan çocuklar sayılırken aşağıdakilerden hangisi geçmez?",
+      "secenekler": [
+        "Şehitlerimizin geride bıraktığı çocuklar",
+        "Hastalık veya kaza sebebiyle ailesinden mahrum kalanlar",
+        "Terk edilmiş ve sokakta bırakılmış çocuklar",
+        "Zulüm ve savaşların mağduru çocuklar"
+      ],
+      "dogru_idx": 2,
+      "aciklama": "Hutbede şehit çocukları, “hastalık veya kaza sebebiyle ailesinden mahrum kalmış” olanlar ve “zulüm ve savaşların mağduru masum çocuklar” sayılır; terk edilmiş ve sokakta bırakılmış çocuklar bu sayımda geçmez."
+    },
+    {
+      "sira": 2,
+      "metin": "Hutbede anılan ayete göre yetimler hakkında hayırlı olan iş hangisidir?",
+      "secenekler": [
+        "Onların durumlarını iyileştirmek",
+        "Onları evlat edinmek",
+        "Mallarını çoğaltmak",
+        "Onlara ev sahibi yapmak"
+      ],
+      "dogru_idx": 0,
+      "aciklama": "“…Sana yetimler hakkında soruyorlar. De ki: Onların durumlarını iyileştirmek hayırlı bir iştir...” (Bakara, 2/220)"
+    },
+    {
+      "sira": 3,
+      "metin": "Hutbeye göre yetime yuvasını açan, onu bağrına basan ve sofrasına ortak eden kişinin hanesi ne olur?",
+      "secenekler": [
+        "Genişler",
+        "Bereketlenir",
+        "Huzurla dolar",
+        "Rahmetle dolar"
+      ],
+      "dogru_idx": 1,
+      "aciklama": "“Bir yetime yuvasını açan, onu bağrına basan ve sofrasına ortak eden kişinin hanesi bereketlenir.”"
+    },
+    {
+      "sira": 4,
+      "metin": "Hutbeye göre yetimin hor görüldüğü, kalbinin kırıldığı ve kötü muameleye maruz kaldığı bir hane nasıl bir hanedir?",
+      "secenekler": [
+        "En bereketsiz",
+        "En huzursuz",
+        "En değersiz",
+        "En hayırsız"
+      ],
+      "dogru_idx": 3,
+      "aciklama": "“Yetimin hor görüldüğü, kalbinin kırıldığı ve kötü muameleye maruz kaldığı bir hane, en hayırsız hanedir.” (İbn Mâce, Edeb, 6)"
+    },
+    {
+      "sira": 5,
+      "metin": "Hutbede, kültürümüzde “dürr-i yetîm” denilen inci için bugün bize düşen görev nedir?",
+      "secenekler": [
+        "Yetimlerimizin koruyucusu olmak",
+        "Yetimlerimizin sedefi olmak",
+        "Yetimlerimizin kefili olmak",
+        "Yetimlerimizin velisi olmak"
+      ],
+      "dogru_idx": 1,
+      "aciklama": "“Bugün bize düşen, her biri birer inci olan yetimlerimizin sedefi olmaktır.”"
+    }
+  ]
+}
