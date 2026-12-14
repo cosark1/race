@@ -1,0 +1,42 @@
+{
+  "tarih": "2026-12-04",
+  "baslik": "Üç Aylar",
+  "korpus_hutbe_id": "04.12.2026",
+  "sorular": [
+    {
+      "sira": 1,
+      "metin": "Hutbeye göre üç aylar, tilavet ettiğimiz Kur’an-ı Kerim’le gönlümüze ne vermek için gelir?",
+      "secenekler": ["Sekinet", "Şifa", "İnşirah", "Nur"],
+      "dogru_idx": 2,
+      "aciklama": "“Üç aylar; tilavet ettiğimiz Kur’an-ı Kerim’le gönlümüze inşirah, verdiğimiz sadakalarla kazançlarımıza bereket katmak için gelir.”"
+    },
+    {
+      "sira": 2,
+      "metin": "Hutbeye göre üç aylar, kalbimizi neyin pasından temizlemek için gelir?",
+      "secenekler": ["Kin ve nefretin", "Kibir ve hasedin", "Gaflet ve günahın", "Hırs ve cimriliğin"],
+      "dogru_idx": 0,
+      "aciklama": "“Üç aylar; aynı zamanda dilimizi yalandan, gözümüzü haramdan, elimizi kötülükten, kalbimizi kin ve nefretin pasından temizlemek için gelir.”"
+    },
+    {
+      "sira": 3,
+      "metin": "Hutbede, o manevi bahara tekrar erişip erişemeyeceğimizi bilemediğimiz hatırlatıldıktan sonra kesin olduğu söylenen şey nedir?",
+      "secenekler": ["Dünya hayatının bir imtihan olduğu", "Her amelin hesabının sorulacağı", "Tövbe kapısının her zaman açık olduğu", "Hayatta eriştiğimiz her günün değerli olduğu"],
+      "dogru_idx": 3,
+      "aciklama": "“Ama kesin olan bir şey vardır ki, o da hayatta eriştiğimiz her günün değerli olduğudur.”"
+    },
+    {
+      "sira": 4,
+      "metin": "Hutbede bu mübarek mevsim için yapılan çağrılar arasında aşağıdakilerden hangisi yer almaz?",
+      "secenekler": ["Büyüklerimizin hâlini hatırını sormak", "Hastalarımızı ziyaret etmek", "Akrabalık bağlarımızı canlı tutmak", "Komşularımızın gönlünü almak"],
+      "dogru_idx": 1,
+      "aciklama": "Hutbede “Büyüklerimizin hâlini hatırını soralım, akrabalık bağlarımızı canlı tutalım, komşularımızın gönlünü alalım.” denilir; hasta ziyareti bu çağrılar arasında geçmez."
+    },
+    {
+      "sira": 5,
+      "metin": "Hutbenin sonunda okunan duayı tamamlayınız: “Allah’ım! Senden hayırlı işler yapmayı, … diliyorum.”",
+      "secenekler": ["ibadetlerimde devamlı olmayı", "helal rızık kazanmayı", "kötülükleri terk etmeyi", "güzel ahlak sahibi olmayı"],
+      "dogru_idx": 2,
+      "aciklama": "“Allah’ım! Senden hayırlı işler yapmayı, kötülükleri terk etmeyi diliyorum...” (Tirmizî, Tefsîru’l-Kur’ân, 39; İbn Hanbel, V, 243)"
+    }
+  ]
+}
