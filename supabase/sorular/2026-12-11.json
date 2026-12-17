@@ -1,0 +1,18 @@
+{"tarih": "2026-12-11", "baslik": "Rağbetin Sabahında", "korpus_hutbe_id": "11.12.2026",
+ "sorular": [
+ {"sira": 1, "metin": "Hutbeye göre Regaib, insana neyi samimiyetle sorgulama imkânı sunar?",
+  "secenekler": ["Hangi ibadeti ne kadar yerine getirdiğini", "Kimlere ne kadar yardım ettiğini", "Kime ve neye rağbet ettiğini", "Geçmişte hangi hataları yaptığını"], "dogru_idx": 2,
+  "aciklama": "“Regaib; insanın kime ve neye rağbet ettiğini, nelere değer verip yöneldiğini samimiyetle sorgulaması için önemli bir imkândır.”"},
+ {"sira": 2, "metin": "Hutbede kulluğumuzun neye benzememesi gerektiği söylenir?",
+  "secenekler": ["Yağmurdan sonra kuruyan bir dere gibi", "Sadece kandil gecesi yanıp ertesi gün sönen bir ışık gibi", "Baharda açıp kışın solan bir çiçek gibi", "Sabah doğup akşam batan bir güneş gibi"], "dogru_idx": 1,
+  "aciklama": "“Kulluğumuz; sadece kandil gecesi yanıp ertesi gün sönen bir ışık gibi olmamalıdır.”"},
+ {"sira": 3, "metin": "Hutbede kendimize sorduğumuz sorulardan biri, davranışlarımızı neyden arındırabildik mi diye sorulur?",
+  "secenekler": ["Kibirden", "Gafletten", "Ucuptan", "Riyadan"], "dogru_idx": 3,
+  "aciklama": "“Kazancımızı haramdan, sözümüzü yalandan, davranışlarımızı riyadan arındırabildik mi?”"},
+ {"sira": 4, "metin": "Hutbede, başta Gazze ve Doğu Türkistan olmak üzere mazlum coğrafyalardaki insanların gözyaşlarını dindirecek neye rağbet edilmesi istenir?",
+  "secenekler": ["Merhamete", "Dualara", "Sabra", "Cömertliğe"], "dogru_idx": 0,
+  "aciklama": "“Rağbetimiz, başta Gazze ve Doğu Türkistan olmak üzere mazlum coğrafyalardaki insanların gözyaşlarını dindirecek merhamete olsun!”"},
+ {"sira": 5, "metin": "Hutbe, Peygamberimizden nakledilen şu duayla biter: “Allah’ım! Senden; Senin sevgini, Seni sevenlerin sevgisini ve beni Senin sevgine ulaştıracak … isterim.” Boşluğa ne gelir?",
+  "secenekler": ["rızanı", "affını", "ameli", "rahmetini"], "dogru_idx": 2,
+  "aciklama": "“Allah’ım! Senden; Senin sevgini, Seni sevenlerin sevgisini ve beni Senin sevgine ulaştıracak ameli isterim.” (Tirmizî, Deavât, 72)"}
+ ]}
